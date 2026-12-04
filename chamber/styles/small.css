@@ -34,7 +34,6 @@ header span {
     border: none;
     color: green;
     cursor: pointer;
-    
 }
 
 .hamburger::before {

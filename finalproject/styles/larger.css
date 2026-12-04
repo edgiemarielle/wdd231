@@ -1,0 +1,158 @@
+@media only screen and (min-width: 64rem){
+    main{
+        width: 100%;
+    }
+
+    header{
+        padding: 20px;
+    }
+
+    header span {
+        font-size: 40px;
+        padding-top: 0;
+    }
+
+    .hero img {
+        width: 100%;
+        max-width: max-content;
+    }
+    
+    .hamburger {
+        display: none;
+    }
+
+    .navigation {
+        display: block;
+        position: absolute;
+        top: 15px;
+        right: 10px;
+        padding-top: 10px;
+    }
+
+    .navigation ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        align-items: center;
+    }
+
+    .navigation a {
+        border-bottom: none;
+        font-size: 16px;
+    }
+
+    .navigation li.active{
+        background: none;
+    }
+    
+    .navigation li.active > a{
+        background-color: #b5dad8;
+        border-radius: 10px;
+    }
+
+    .popular {
+        width: 100%;
+        max-width: 1000px;
+        margin-inline: auto;
+    }
+
+    .popular h1{
+        font-size: 35px;
+    }
+
+    .popular h2{
+        font-size: 25px;
+    }
+
+    #popular {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+        margin: 20px;
+    }
+
+    .info {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    footer {
+        font-size: 14px;
+    }
+
+    .about{
+        display: flex;
+    }
+
+    .about h1{
+        position: absolute;
+    }
+
+    .welcome {
+        padding-top: 30px;
+    }
+
+    .mission {
+        padding-left: 20px;
+    }
+
+    li{
+        padding-bottom: 10px;
+    }
+
+    .view{
+        display: flex;
+    }
+
+    .recipe {
+        padding: 10px 0 0 20px;
+    }
+
+    #recipe{
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        column-gap: 15px;
+        row-gap: 2px;
+    }
+
+    #recipe article {
+        width: 100%;
+        max-width: 380px;
+        margin: 15px 0 0 20px;
+    }
+
+    #recipe img {
+        width: 100%;
+        max-width: 200px;
+    }
+
+    .send form label{
+        gap: 4px;
+    }
+
+    .send input:not([type="submit"]), .send select, .send textarea{
+        width: 100%;
+        max-width: 290px;
+        margin: 0;
+        padding: 5px;
+    }
+
+
+    .send form {
+        margin-left: 50px;
+    }
+
+    .send h2 {
+        padding-top: 20px;
+        padding-left: 60px;
+        margin: 0px;
+    }
+
+    .send p{
+        padding-bottom: 20px;
+        padding-left: 60px;
+        margin: 0px;
+    }
+}

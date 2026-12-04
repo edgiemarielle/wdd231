@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WDD 231 - Final Project About Page</title>
+    <meta name="description"
+        content="This Final Project About Page provides information about Filipino Cuisines 101 and they has to offer for the visitors of the page.">
+    <meta name="author" content="Edgie Marielle Ambao">
+    <meta property="og:title" content="WDD 231 - Final Project About Page">
+    <meta property="og:description"
+        content="This Final Project About Page provides information about Filipino Cuisines 101 and they has to offer for the visitors of the page.">
+    <meta property="og:url" content="https://edgiemarielle.github.io/wdd231/">
+    <meta property="og:image" content="http://www.w3.org/2000/svg">
+
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Lora:ital,wght@0,400..700;1,400..700&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="icon" href="favicon.ico">
+
+    <script src="scripts/date.js" defer></script>
+    <script src="scripts/navigation.js" defer></script>
+
+</head>
+
+<body>
+    <header>
+        <img src="images/philippine-flag.svg" alt="Site Logo" width="48" height="48">
+        <span>Filipino Cuisines 101</span>
+        <button id="ham-btn" class="hamburger" aria-label="navigation"></button>
+    </header>
+    <nav id="nav-bar" class="navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="active"><a href="about.html" aria-current="page">About</a></li>
+            <li><a href="recipes.html">Recipes</a></li>
+        </ul>
+    </nav>
+    <main>
+        <div class="about">
+        <h1>About Filipino Cuisines 101</h1>
+        <img src="images/filipino-chef.webp" alt="Filipino Cooking" loading="lazy" width="600" height="600">
+            <div class="about-info">
+                <p class="welcome">Welcome to Filipino Cuisines 101, your everyday guide to the flavors, stories, and traditions behind food from the
+                Philippines. Across more than 7,000 islands and over a hundred ethnolinguistic groups, Filipino food brings together
+                Austronesian roots with Chinese, Spanish, American, and broader Southeast Asian influences.</p>
+        
+                <h2>Our Mission</h2>
+                <p class="mission">We make Filipino cooking approachable, clear, and welcoming for both first-timers and longtime fans. Whether you are
+                simmering your first pot of adobo, balancing sourness in sinigang, or learning how regional specialties vary from Luzon
+                to the Visayas and Mindanao.</p>
+        
+                <h3>What You’ll Find Here</h3>
+                <ul>
+                    <li><strong>Everyday Classics & Comfort Food:</strong> Practical guides to staples like adobo, sinigang, pancit, lumpia, and silog
+                    breakfasts.</li>
+                    <li><strong>Flavor & Pantry Basics:</strong> How sweet, salty, sour, and savory notes come together with staples like vinegar, calamansi, soy sauce, bagoong, and
+                    coconut.</li>
+                    <li><strong>Regional & Cultural Context:</strong>A look at how geography, history, and shared family tables shape what ends up on the plate.
+                    <li><strong>Gatherings & Traditions:</strong> From everyday rice meals to pulutan, fiesta spreads, and kamayan dining.</li>
+                </ul>
+
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="icons">
+            <a href="https://www.instagram.com/edgiemarielle/" target="_blank"><img src="images/instagram.svg"
+                    alt="Instagram Profile" width="48" height="48"></a>
+            <a href="https://www.facebook.com/edgiemarielle/" target="_blank"><img src="images/facebook.svg"
+                    alt="Github Profile" width="48" height="48"></a>
+            <a href="https://www.whatsapp.com/" target="_blank"><img src="images/whatsapp.svg" alt="Github Profile"
+                    width="48" height="48"></a>
+        </div>
+        <div class="info">
+            <p>WDD231 | Final Project</p>
+            <p>Edgie Marielle A. Ambao | ©<span id="currentYear"></span></p>
+            <p id="lastModified"></p>
+        </div>
+    </footer>
+</body>
+
+</html>

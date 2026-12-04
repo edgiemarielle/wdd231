@@ -1,0 +1,84 @@
+{
+    "popular": [
+        {
+            "name": "Adobo",
+            "description": "Meat (usually chicken or pork) braised in vinegar, soy sauce, garlic, bay leaves, and black pepper.",
+            "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTyF9oK85wiNxljqVJOEDZHGz0Kd6H9qrPbtBH02Ybcw&s=10"
+        },
+        {
+            "name": "Sinigang",
+            "description": "A sour, savory broth—commonly made with tamarind—simmered with pork, shrimp, or fish and vegetables like water spinach and radish.",
+            "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTRBs9Wm-6rSefABqk7wOaOxXqejPnI4gQuu_y0OHpeQ&s=10"
+        },
+        {
+            "name": "Lechon",
+            "description": "Whole roasted pig with crisp, golden skin, traditionally served at celebrations.",
+            "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVK7RCuFnhkNdS6QkTo1mJkqfO8kqNnoxtf0x4M6X9UA&s=10"
+        },
+        {
+            "name": "Sisig",
+            "description": "Chopped, sizzling pork seasoned with calamansi (or vinegar), chili, and onions, eaten with rice or as pulutan (bar food).",
+            "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5Zveo37_oqKecKXWra1BcI_4IRAwRAU9byfGGTgCH2Q&s=10"
+        },
+        {
+            "name": "Kare-Kare",
+            "description": "Rich peanut-based stew with oxtail, tripe, and vegetables like eggplant and string beans, paired with bagoong (fermented shrimp paste).",
+            "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKv5g7HpX6wYA6LfuuVsvlckrz0_CygbvVB70hVQSv5g&s=10"
+        },
+        {
+            "name": "Chicken Inasal",
+            "description": "Grilled chicken marinated in calamansi, garlic, ginger, and annatto oil, served with rice and chicken oil.",
+            "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnr2w3WRECJ7paUhscQx5TqT8hPSfj7nLeJuFYqQED0w&s=10"
+        },
+        {
+            "name": "Pancit",
+            "description": "Stir-fried or soupy noodle dishes (such as pancit bihon or pancit canton) topped with meat, vegetables, and calamansi.",
+            "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQp7UsuPnXgz6KkVVMzZ2RX4S8C0wyY8A4COpUlSYPYgg&s=10"
+        },
+        {
+            "name": "Turon",
+            "description": "Sliced saba bananas (often with jackfruit) wrapped in spring roll skin, coated in brown sugar, and deep-fried until caramelized.",
+            "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRskgwT6-voN0DvI5g4bnhanF3Iewkwx3nbSDov3o20Ig&s=10"
+        },
+        {
+            "name": "Banana Cue",
+            "description": "Skewered saba bananas deep-fried with a glossy brown sugar coating.",
+            "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQci1EegQ54rBTnVyqpGqO8pLpSq5FvvQxVDORXkt6m3w&s=10"
+        },
+        {
+            "name": "Lumpiang Shanghai",
+            "description": "Crispy, deep-fried rolls filled with seasoned ground pork or beef and minced vegetables.",
+            "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9eupW-NDLL5bJwGti12QmzLr7IXw8T9NU6BVaK2r56w&s=10"
+        },
+        {
+            "name": "Taho",
+            "description": "Warm silken tofu topped with sweet arnibal (caramelized brown sugar syrup) and chewy sago pearls.",
+            "photo": "https://www.aboutfilipinofood.com/wp-content/uploads/taho.jpg"
+        },
+        {
+            "name": "Halo-Halo",
+            "description": "Shaved ice layered with sweetened beans, jellies, fruit preserves, evaporated milk, and ube (purple yam) ice cream.",
+            "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkHaICf1bD6G9h1xaVRz8LjVpwkQdzSokJZRMbrlMf2A&s=10"
+        },
+        {
+            "name": "Puto & Kakanin",
+            "description": "Steamed rice cakes (puto), cassava cake, and bibingka (rice cake often baked with salted egg and cheese).",
+            "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8VcF1BglXQdLA8XYyx3w9YlHsGgCAyk7h_rmiIvl0fQ&s=10"
+        },
+        {
+            "name": "Bicol Express",
+            "description": "Rich and spicy pork stew simmered in coconut milk, shrimp paste, garlic, and plenty of chili peppers.",
+            "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqUEdsP7S_WRIiMCO-4wjYlntnZHgVyMWKI6lNlkhWDxk1uQLe1MxJnC95xmHSLswDI_knY4AVtFW0XAEfYDvcmyMeIwb3ExBKt9YTBYGBRw0_d_HkKg&s=10&ec=122332351"
+        },
+        {
+            "name": "Bulalo",
+            "description": "Comforting beef shank and bone marrow soup simmered for hours until tender, served with corn, cabbage, and bok choy.",
+            "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcaeVg6k4fruylkoPkzbb8f6T1TEbMqR51EYcgFt6GwsJUrXVp4BodYs4hkFpcLZl_XqclFhfP4zFMJ8-9ABir0agnwuZ8Gns-WwoqPKJN6BDfIHbc&s=10&ec=122332351"
+        },
+        {
+            "name": "Leche Flan",
+            "description": "Rich, silky steamed caramel custard made with egg yolks and condensed milk, often served as a dessert or Halo-Halo topping.",
+            "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTds-C95QJoAvGikNsEBPKeIl3f4dbTO4jXYojOUaUHFsKfy4JxdJ22iwSYBsuGkwdhe0wBDhoZbyeG0WOEIdgnDmEA6Cbm8vVGRPU2huJb-ZcgcVJ92A&s=10&ec=122332351"
+        }
+    ]
+}

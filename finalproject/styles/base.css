@@ -6,6 +6,25 @@
 header {
     background-color: #85a9ab;
     padding: 10px;
+    display: flex;
+}
+
+header span {
+    font-family: "Dancing Script";
+    color: #001c47;
+    font-size: 25px;
+    padding-left: 10px;
+    padding-top: 10px;
+    font-weight: 700;
+}
+
+.hero img {
+    display: block;
+    justify-self: center;
+    width: 100%;
+    max-width: fit-content;
+    height: auto;
+    padding-bottom: 30px;
 }
 
 h1, h2 {
@@ -15,24 +34,299 @@ h1, h2 {
 
 main{
     background-color: #D3D4CC;
-    padding: 10px;
     padding-bottom: 20px;
 }
 
-p{
+.hamburger {
+    background: none;
+    border: none;
+    color: #001c47;
+    cursor: pointer;
+    margin-left: auto;
+}
+
+.hamburger::before {
+    content: "\2630";
+    font-size: 35px;
+}
+
+.hamburger.show::before {
+    content: "\00D7";
+}
+
+.navigation {
+    display: none;
+}
+
+.navigation.show {
+    display: block;
+}
+
+.navigation ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navigation a {
+    display: block;
+    padding: 10px 15px;
+    color: #02132d;
+    text-decoration: none;
+    border-bottom: solid 1px #ddd;
     font-family: "Lora";
     font-size: 14px;
-    color: #001c47;
-    padding: 10px 0 5px 30px;
+    font-weight: 500;
 }
 
-.wireframes p {
+.navigation li.active {
+    background-color: #b5dad8;
+    border-radius: 10px;
+}
+
+.navigation a:hover {
+    background-color: #e2dfda;
+    border-radius: 10px;
+}
+
+.popular h1{
+    background-color: #85a9ab;
+    padding: 10px;
+    font-size: 25px;
+    text-decoration: underline;
+    border-radius: 30px;
     text-align: center;
+    margin-bottom: 10px;
+    margin: 10px;
 }
 
-img {
+.popular article {
+    background-color: #85a9ab;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+.popular h2{
+    background-color: #001c47;
+    color: #D3D4CC;
+    padding: 8px;
+    padding-left: 20px;
+}
+
+.popular img {
     display: block;
-    margin-left: auto;
-    margin-right: auto;
-    margin-bottom: 20px;
+    border-radius: 100px;
+    padding: 10px;
+    margin-top: 20px;
+    margin-inline: auto;
+}
+
+.popular p{
+    text-align: center;
+    padding: 20px;
+    font-family: "Lora";
+    color: #02132d;
+}
+
+.popular a{
+    background-color: #001c47;
+    text-decoration: none;
+    color: #D3D4CC;
+    font-size: 16px;
+    padding: 10px;
+    border-radius: 10px;
+    display: block;
+    width: fit-content;
+    margin-inline: auto;
+}
+
+.icons {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding-top: 10px;
+    color: #02132d;
+    font-family: "Lora";
+}
+
+footer {
+    background-color: #85a9ab;
+    padding: 20px;
+}
+
+.about h1{
+    padding: 10px;
+}
+
+.about h3{
+    font-family: "Dancing Script";
+    font-size: 25px;
+}
+
+.about img {
+    width: 100%;
+}
+
+.about-info {
+    font-family: "Lora";
+    padding: 15px;
+    color: #001c47;
+}
+
+.about-info h2{
+    font-size: 25px;
+}
+
+.about-info p{
+    text-align: justify;
+    padding-bottom: 20px;
+}
+
+.view {
+    padding: 10px;
+}
+
+.view h1{
+    padding-left: 10px;
+}
+
+.recipe{
+    padding: 5px;
+}
+
+#recipe article {
+    display: flex;
+    flex-direction: column;
+    background-color: #85a9ab;
+    border: 1px solid #192e4e;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+#recipe h2{
+    font-family: "Lora";
+    font-size: 22px;
+    text-decoration: underline;
+}
+
+#recipe img {
+    margin-inline: auto;
+    border-radius: 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+#recipe button {
+    width: fit-content;
+    margin-inline: auto;
+    background-color: #001c47;
+    font-family: "Lora";
+    padding: 5px 12px;
+    border-radius: 10px;
+    border: 1px solid #D3D4CC;
+    color: #D3D4CC;
+}
+
+dialog {
+    justify-self: center;
+    inset: 0;
+    margin: auto;
+    font-family: "Lora";
+    color: #001c47;
+    border-radius: 5px;
+}
+
+dialog button {
+    position: absolute;
+    right: 20px;
+    font-weight: 700;
+    padding: 4px 8px;
+}
+
+dialog p {
+    margin: 10px;
+}
+
+.send {
+    font-family: "Lora";
+    color: #02132d;
+}
+
+.send h2 {
+    font-family: "Lora";
+    font-size: 30px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.send p {
+    font-size: 13px;
+    text-align: center;
+    margin: 10px;
+    margin-top: 0;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin-bottom: 10px;
+    width: 100%;
+    max-width: 300px;
+    padding-left: 10px;
+    
+}
+
+select, input[type="submit"] {
+    padding: 5px;
+    border: 1px solid #bdbdbd;
+    border-radius: 5px;
+    max-width: 290px;
+    width: 100%;
+    margin-left: 10px;
+    margin-bottom: 10px;
+    font-family: "Lora";
+}
+
+select {
+    margin: 0;
+}
+
+input[type="submit"]{
+    font-weight: 600;
+    font-size: 16px;
+    color: #ebece7;
+    background-color: #001c47;
+}
+
+#thank-you {
+    text-align: center;
+    padding-top: 30px;
+    color: #001c47;
+    font-family: "Lora";
+}
+
+.success {
+    padding-top: 20px;
+}
+
+
+.date{
+    padding-top: 40px;
+    text-align: right;
+    margin-right: 20px;
+    font-size: 14px;
 }
