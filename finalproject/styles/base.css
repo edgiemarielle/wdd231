@@ -161,6 +161,16 @@ footer {
     padding: 20px;
 }
 
+.video {
+    text-align: center;
+    font-family: "Lora";
+    padding-top: 10px;
+}
+
+.video a{
+    color: #001c47;
+}
+
 .about h1{
     padding: 10px;
 }
